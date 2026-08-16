@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cjfac\\source\\repos\\AppSumaAuto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4FBA9E67-CDD3-962D-8DA0-A4982428ABC6}|AppSumaAuto\\AppSumaAuto.csproj|c:\\users\\cjfac\\source\\repos\\appsumaauto\\appsumaauto\\suma.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FBA9E67-CDD3-962D-8DA0-A4982428ABC6}|AppSumaAuto\\AppSumaAuto.csproj|solutionrelative:appsumaauto\\suma.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FBA9E67-CDD3-962D-8DA0-A4982428ABC6}|AppSumaAuto\\AppSumaAuto.csproj|c:\\users\\cjfac\\source\\repos\\appsumaauto\\appsumaauto\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FBA9E67-CDD3-962D-8DA0-A4982428ABC6}|AppSumaAuto\\AppSumaAuto.csproj|solutionrelative:appsumaauto\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FBA9E67-CDD3-962D-8DA0-A4982428ABC6}|AppSumaAuto\\AppSumaAuto.csproj|c:\\users\\cjfac\\source\\repos\\appsumaauto\\appsumaauto\\suma.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4FBA9E67-CDD3-962D-8DA0-A4982428ABC6}|AppSumaAuto\\AppSumaAuto.csproj|solutionrelative:appsumaauto\\suma.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\cjfac\\source\\repos\\AppSumaAuto\\AppSumaAuto\\App.xaml.cs",
+              "RelativeDocumentMoniker": "AppSumaAuto\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\cjfac\\source\\repos\\AppSumaAuto\\AppSumaAuto\\App.xaml.cs",
+              "RelativeToolTip": "AppSumaAuto\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T13:42:50.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Suma.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\cjfac\\source\\repos\\AppSumaAuto\\AppSumaAuto\\Suma.xaml.cs",
+              "RelativeDocumentMoniker": "AppSumaAuto\\Suma.xaml.cs",
+              "ToolTip": "C:\\Users\\cjfac\\source\\repos\\AppSumaAuto\\AppSumaAuto\\Suma.xaml.cs",
+              "RelativeToolTip": "AppSumaAuto\\Suma.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T13:33:44.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Suma.xaml",
+              "DocumentMoniker": "C:\\Users\\cjfac\\source\\repos\\AppSumaAuto\\AppSumaAuto\\Suma.xaml",
+              "RelativeDocumentMoniker": "AppSumaAuto\\Suma.xaml",
+              "ToolTip": "C:\\Users\\cjfac\\source\\repos\\AppSumaAuto\\AppSumaAuto\\Suma.xaml",
+              "RelativeToolTip": "AppSumaAuto\\Suma.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-13T13:27:39.867Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

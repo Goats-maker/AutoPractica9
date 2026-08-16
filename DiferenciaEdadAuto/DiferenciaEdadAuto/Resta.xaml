@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DiferenciaEdadAuto.Resta"
+             Title="Resta">
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Label 
+            Text="Diferencia de Edades"
+            FontSize="22"
+            FontAttributes="Bold"
+            HorizontalOptions="Center" />
+
+        <Entry x:Name="entryEdad1" 
+               Placeholder="Ingresa la primera edad" 
+               Keyboard="Numeric" />
+
+        <Entry x:Name="entryEdad2" 
+               Placeholder="Ingresa la segunda edad" 
+               Keyboard="Numeric" />
+
+        <Entry x:Name="entryResultado" 
+               IsReadOnly="True" 
+               Placeholder="Diferencia en años" />
+
+        <Button x:Name="btnCalcular" 
+                Text="Calcular Diferencia" 
+                Clicked="btnCalcular_Clicked" />
+
+    </VerticalStackLayout>
+</ContentPage>

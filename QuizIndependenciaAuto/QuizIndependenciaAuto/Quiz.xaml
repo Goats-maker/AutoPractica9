@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="QuizIndependenciaAuto.Quiz"
+             Title="Quiz">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="Trivia Patria"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <!-- Pregunta 1 -->
+            <Label Text="1. ¿En qué año se firmó el Acta de Independencia de Centroamérica?"
+                   FontSize="16" FontAttributes="Bold" Margin="0,10,0,0" />
+            <RadioButton x:Name="p1_a" Content="1811" GroupName="P1" />
+            <RadioButton x:Name="p1_b" Content="1821" GroupName="P1" />
+            <RadioButton x:Name="p1_c" Content="1842" GroupName="P1" />
+
+            <!-- Pregunta 2 -->
+            <Label Text="2. ¿Quién lideró el Primer Grito de Independencia en San Salvador?"
+                   FontSize="16" FontAttributes="Bold" Margin="0,10,0,0" />
+            <RadioButton x:Name="p2_a" Content="Gerardo Barrios" GroupName="P2" />
+            <RadioButton x:Name="p2_b" Content="José Matías Delgado" GroupName="P2" />
+            <RadioButton x:Name="p2_c" Content="Francisco Morazán" GroupName="P2" />
+
+            <!-- Pregunta 3 -->
+            <Label Text="3. ¿En qué fecha se celebra el Día de la Independencia en El Salvador?"
+                   FontSize="16" FontAttributes="Bold" Margin="0,10,0,0" />
+            <RadioButton x:Name="p3_a" Content="15 de septiembre" GroupName="P3" />
+            <RadioButton x:Name="p3_b" Content="5 de noviembre" GroupName="P3" />
+            <RadioButton x:Name="p3_c" Content="15 de octubre" GroupName="P3" />
+
+            <Button x:Name="btnEvaluar" 
+                    Text="Ver Resultado" 
+                    Clicked="btnEvaluar_Clicked" 
+                    Margin="0,15,0,0" />
+
+            <Label x:Name="labelResultado" 
+                   FontSize="18" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center" 
+                   TextColor="DarkBlue" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

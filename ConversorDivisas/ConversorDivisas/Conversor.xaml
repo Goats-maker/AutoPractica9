@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ConversorDivisas.Conversor"
+             Title="Conversor">
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Label 
+            Text="Conversor de Divisas (USD)"
+            FontSize="22"
+            FontAttributes="Bold"
+            HorizontalOptions="Center" />
+
+        <Entry x:Name="entryMonto" 
+               Placeholder="Ingresa el monto en USD ($)" 
+               Keyboard="Numeric" />
+
+        <Picker x:Name="pickerMoneda" 
+                Title="Selecciona la conversión">
+            <Picker.Items>
+                <x:String>Dólar a Euro (€)</x:String>
+                <x:String>Dólar a Libra Esterlina (£)</x:String>
+                <x:String>Dólar a Quetzal (Q)</x:String>
+            </Picker.Items>
+        </Picker>
+
+        <Entry x:Name="entryResultado" 
+               IsReadOnly="True" 
+               Placeholder="Resultado de la conversión" />
+
+        <Button x:Name="btnConvertir" 
+                Text="Convertir" 
+                Clicked="btnConvertir_Clicked" />
+
+    </VerticalStackLayout>
+</ContentPage>
